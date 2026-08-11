@@ -1,4 +1,4 @@
-package dowluru.aakash.demo;
+package dowluru.aakash.demo.dto;
 
 public class CreateResponseRequest {
     private String result;

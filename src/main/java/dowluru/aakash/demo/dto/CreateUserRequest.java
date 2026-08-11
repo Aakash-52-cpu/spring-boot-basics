@@ -1,4 +1,4 @@
-package dowluru.aakash.demo;
+package dowluru.aakash.demo.dto;
 
 public class CreateUserRequest {
     private String name;
